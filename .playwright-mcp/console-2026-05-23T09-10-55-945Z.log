@@ -1,0 +1,26 @@
+[     849ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/dashboard:25
+[    1760ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/dashboard:84
+[    2710ms] [WARNING] Tried to use the 'fill' option without the 'Filler' plugin enabled. Please import and register the 'Filler' plugin and make sure it is not disabled in the options @ http://127.0.0.1:8000/dashboard:84
+[    6325ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/dashboard:25
+[    7070ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/dashboard:84
+[    7975ms] [WARNING] Tried to use the 'fill' option without the 'Filler' plugin enabled. Please import and register the 'Filler' plugin and make sure it is not disabled in the options @ http://127.0.0.1:8000/dashboard:84
+[   18432ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/dashboard:0
+[   18448ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/dashboard:25
+[   19319ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/dashboard:84
+[   19635ms] [WARNING] Tried to use the 'fill' option without the 'Filler' plugin enabled. Please import and register the 'Filler' plugin and make sure it is not disabled in the options @ http://127.0.0.1:8000/dashboard:84
+[   23341ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/dashboard:0
+[   23371ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/dashboard:25
+[   23818ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/dashboard:84
+[   24479ms] [WARNING] Tried to use the 'fill' option without the 'Filler' plugin enabled. Please import and register the 'Filler' plugin and make sure it is not disabled in the options @ http://127.0.0.1:8000/dashboard:84
+[   39674ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/dashboard:0
+[   39777ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/dashboard:25
+[   39964ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/dashboard:84
+[   40556ms] [WARNING] Tried to use the 'fill' option without the 'Filler' plugin enabled. Please import and register the 'Filler' plugin and make sure it is not disabled in the options @ http://127.0.0.1:8000/dashboard:84
+[   44748ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/dashboard:0
+[   44823ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/dashboard:25
+[   45971ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/dashboard:84
+[   46299ms] [WARNING] Tried to use the 'fill' option without the 'Filler' plugin enabled. Please import and register the 'Filler' plugin and make sure it is not disabled in the options @ http://127.0.0.1:8000/dashboard:84
+[   56899ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/dashboard:0
+[   56927ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/dashboard:25
+[   59135ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/dashboard:84
+[   59578ms] [WARNING] Tried to use the 'fill' option without the 'Filler' plugin enabled. Please import and register the 'Filler' plugin and make sure it is not disabled in the options @ http://127.0.0.1:8000/dashboard:84

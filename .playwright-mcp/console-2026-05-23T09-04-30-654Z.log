@@ -1,0 +1,41 @@
+[    2845ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[    3497ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
+[    3842ms] Error: Ziggy error: route 'home' is not in the route list.
+    at new r (http://127.0.0.1:8000/login:13:21633)
+    at http://127.0.0.1:8000/login:13:28261
+    at AuthSimpleLayout (http://[::1]:5173/resources/js/layouts/auth/auth-simple-layout.tsx:22:44)
+    at react-stack-bottom-frame (http://[::1]:5173/node_modules/.vite/deps/react-dom_client.js?v=122b9ee3:16192:20)
+    at renderWithHooks (http://[::1]:5173/node_modules/.vite/deps/react-dom_client.js?v=122b9ee3:4306:24)
+    at updateFunctionComponent (http://[::1]:5173/node_modules/.vite/deps/react-dom_client.js?v=122b9ee3:5972:21)
+    at beginWork (http://[::1]:5173/node_modules/.vite/deps/react-dom_client.js?v=122b9ee3:7048:20)
+    at runWithFiberInDEV (http://[::1]:5173/node_modules/.vite/deps/react-dom_client.js?v=122b9ee3:726:18)
+    at performUnitOfWork (http://[::1]:5173/node_modules/.vite/deps/react-dom_client.js?v=122b9ee3:10831:98)
+    at workLoopSync (http://[::1]:5173/node_modules/.vite/deps/react-dom_client.js?v=122b9ee3:10692:43)
+[    3843ms] [WARNING] %s
+
+%s
+ An error occurred in the <AuthSimpleLayout> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:8000/login:84
+[   60412ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[   61139ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
+[   63117ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/login:0
+[   63146ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[   63940ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
+[   75019ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/login:0
+[   75021ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[   75504ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
+[   88765ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/login:0
+[   88809ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[   91076ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
+[  100522ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/login:0
+[  100608ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[  104035ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
+[  110745ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/login:0
+[  111054ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[  113189ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
+[  123120ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/login:0
+[  123143ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[  124515ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
+[  133818ms] [WARNING] Error while trying to use the following icon from the Manifest: http://127.0.0.1:8000/logo.svg (Download error or resource isn't a valid image) @ http://127.0.0.1:8000/login:0
+[  133840ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://127.0.0.1:8000/_boost/browser-logs @ http://127.0.0.1:8000/login:25
+[  134863ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:8000/login:84
